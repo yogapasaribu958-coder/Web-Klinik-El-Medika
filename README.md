@@ -106,8 +106,8 @@ inventory-klinik/
 
 1. **Clone repository:**
    ```bash
-   git clone https://github.com/nuby911/inventory-klinik.git
-   cd inventory-klinik
+   git clone https://github.com/yogapasaribu958-coder/Web-Klinik-El-Medika.git
+   cd Web-Klinik-El-Medika
    ```
 
 2. **Instal dependensi (root, server, dan client):**
